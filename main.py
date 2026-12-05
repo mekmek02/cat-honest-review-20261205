@@ -1,18 +1,19 @@
 """One Line Only: Your Cat's Honest Review of You.
 
-The cat reviews its human like a harsh critic: a two-star verdict, one
-concrete feline detail (the bare ankle under the duvet, bitten nightly),
-and the twist that the human is the one being trained. The program
-deterministically writes the entry text to entry.txt in the output
-directory (/output when present, otherwise ./output).
+The cat reviews its human like a harsh critic: a two-star verdict, the
+ownership twist (he insists the cat is his), one concrete feline detail
+(the ankle offered under the duvet to the cat's teeth nightly), and the
+closing verdict that training works. The program deterministically
+writes the entry text to entry.txt in the output directory (/output
+when present, otherwise ./output).
 """
 
 import os
 from pathlib import Path
 
 ENTRY = (
-    "Two stars: he flinches when I bite his ankle under the duvet, "
-    "yet leaves it there nightly \u2014 training is working."
+    "Two stars: insists I'm his cat, yet nightly offers his ankle "
+    "under the duvet to my teeth. Training works."
 )
 
 # The gate accepts UTF-8 text of 1 to 120 characters.
